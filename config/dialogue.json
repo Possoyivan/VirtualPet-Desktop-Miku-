@@ -1,0 +1,30 @@
+{
+  "idle": [
+    "La la la~ ♪",
+    "¿Has bebido agua hoy? 💧",
+    "¡No olvides descansar un poco!",
+    "¿En qué estás trabajando?",
+    "¡Lo estás haciendo genial!",
+    "¡Ganbatte!",
+    "¡Cantemos juntos! ♪",
+    "Ahora mismo me comería un puerro...",
+    "*tararea una melodía*",
+    "Estírate un poquito, ¿sí?",
+    "¿Compilará a la primera? ...Ya, claro."
+  ],
+  "poke": ["¡Eh! ¿Qué haces?", "¡Hola!", "¡Boop!", "¿Me llamabas?", "¡Cosquillas!"],
+  "poke_many": ["¡Basta ya! ¡Me voy! 😤", "¡Hmpf! Me largo~", "¡Que me vas a gastar!"],
+  "grab": ["¡Waaah!", "¡Suéltame~!", "¡Me elevo!", "¡Cuidado con las coletas!"],
+  "throw": ["¡Yaaahoooo!", "¡Wiiiii!", "¡Aaaaah!"],
+  "land": ["¡Aterrizaje perfecto!", "Todo controlado...", "Eso fue divertido~"],
+  "land_hard": ["¡Auch!", "¡Ouch! Me mareé...", "¡Eso dolió!"],
+  "wake": ["¡Ah! ¡Solo descansaba los ojos!", "¡Estoy despierta! ...casi.", "Mmm... ¿ya es de día?"],
+  "sleep": ["Zzz...", "Zzz... puerros... zzz"],
+  "chase_start": ["¡Ese cursor se mueve!", "¡Te voy a atrapar!", "Ooh, ¿qué es eso?"],
+  "chase_catch": ["¡Te pillé!", "¡Atrapado!", "¡Ja! Eres lento~"],
+  "chase_giveup": ["Hmph, se fue...", "Qué aburrido..."],
+  "leek_found": ["¡Un puerro!", "¿¡Eso es un puerro!?", "¡¡PUERRO!!"],
+  "eat": ["¡Ñam!", "Ñam ñam..."],
+  "eat_done": ["¡Delicioso! ♪", "Gracias por el puerro~", "¡Puerro-poder activado!"],
+  "sing": ["La la la~ ♪", "♪ Mmm mmm~ ♪", "Tarara~ ♪"]
+}
